@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohammed Tarig — Web Application Developer</title>
+<meta name="claude:search" content="Bilingual (English and Arabic) freelance portfolio for Mohammed Tarig, a web application developer with SOC and cybersecurity skills. Dark navy design with a typing hero, skills, three live projects (Lumira, VISO, XLANORA) and a contact form. Similar to a developer personal portfolio site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060b18;--panel:#0d1428;--line:#1b2745;--tx:#e8edf9;--mut:#8f9bb8;--ac:#3b82f6;--or:#f59e0b;--chip:#142042;--nav:rgba(6,11,24,.8)}
+:root[data-theme=light]{--bg:#f4f7fd;--panel:#fff;--line:#dbe3f3;--tx:#0b1530;--mut:#56638a;--chip:#e8efff;--nav:rgba(244,247,253,.85)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:16px/1.7 Inter,"IBM Plex Sans Arabic",sans-serif;background:var(--bg);color:var(--tx);overflow-x:hidden;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+[dir=rtl] body,[dir=rtl] input,[dir=rtl] textarea,[dir=rtl] button{font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
+h1,h2,h3,.logo{font-family:"Space Grotesk","IBM Plex Sans Arabic",sans-serif;line-height:1.15}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+section{padding:90px 0;position:relative}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.28;animation:bl 14s ease-in-out infinite;pointer-events:none}
+@keyframes bl{50%{transform:translate(40px,-30px) scale(1.15)}}
+header{position:fixed;inset:0 0 auto;z-index:20;background:var(--nav);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar{display:flex;align-items:center;gap:14px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
+.logo b{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#3b82f6,#1d4ed8);display:grid;place-items:center;color:#fff;font-size:15px}
+.logo small{display:block;font:400 11px Inter,sans-serif;color:var(--mut)}
+nav{margin-inline-start:auto;display:flex;gap:4px}
+nav a{padding:7px 13px;border-radius:99px;font-size:14px;color:var(--mut);transition:.2s}
+nav a:hover,nav a.on{color:var(--tx);background:var(--chip)}
+.ib{height:40px;min-width:40px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--tx);cursor:pointer;font-size:14px;transition:.2s}
+.ib:hover{border-color:var(--ac)}
+#menu{display:none}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px;overflow:hidden}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:7px 15px;border:1px solid var(--line);border-radius:99px;background:var(--panel);font-size:13px;color:var(--ac);font-weight:500}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 #22c55e;animation:pg 2s infinite}
+@keyframes pg{70%{box-shadow:0 0 0 9px transparent}}
+h1{font-size:clamp(38px,6vw,68px);font-weight:700;margin:22px 0 14px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--ac)}
+.role{font-size:20px;font-weight:600;color:var(--ac);min-height:34px}
+.role::after{content:"";display:inline-block;width:2px;height:1em;background:var(--or);margin-inline-start:4px;vertical-align:-2px;animation:cr 1s steps(1) infinite}
+@keyframes cr{50%{opacity:0}}
+.lead{color:var(--mut);max-width:520px;margin:18px 0 28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:13px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--panel);cursor:pointer;transition:.2s;color:var(--tx)}
+.btn.p{background:var(--ac);border-color:var(--ac);color:#fff;box-shadow:0 10px 30px -8px var(--ac)}
+.btn:hover{transform:translateY(-2px)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.frame{position:relative;border:1px solid var(--line);border-radius:22px;background:var(--panel);padding:14px;box-shadow:0 30px 80px -30px rgba(59,130,246,.5);transform:rotate(-2deg);transition:.4s}
+.frame:hover{transform:rotate(0)}
+.fb{display:flex;gap:6px;align-items:center;padding:2px 4px 12px;font:600 12px "Space Grotesk";color:var(--mut)}
+.fb i{width:10px;height:10px;border-radius:50%;background:#ef4444}.fb i:nth-child(2){background:#f59e0b}.fb i:nth-child(3){background:#22c55e}
+.fb span{margin-inline-start:auto}
+.ph{border-radius:14px;background:linear-gradient(160deg,#dbeafe,#7aa7f5);overflow:hidden;aspect-ratio:4/4.6}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:top;mix-blend-mode:multiply;display:block}
+.fl{position:absolute;padding:10px 14px;border-radius:14px;background:var(--panel);border:1px solid var(--line);font-size:13px;font-weight:600;box-shadow:0 14px 30px -12px #000;animation:fy 5s ease-in-out infinite}
+.fl small{display:block;color:var(--mut);font-weight:400;font-size:11px}
+.fl.a{inset-inline-end:-14px;bottom:60px}.fl.b{inset-inline-start:-18px;top:90px;animation-delay:-2.5s}
+@keyframes fy{50%{transform:translateY(-10px)}}
+.eb{display:flex;align-items:center;gap:12px;color:var(--ac);font-weight:600;font-size:14px;margin-bottom:12px}
+.eb::before{content:"";width:34px;height:3px;background:var(--or);border-radius:3px}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:700;margin-bottom:14px;letter-spacing:-.01em}
+.sub{color:var(--mut);max-width:620px;margin-bottom:40px}
+.ag{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.st{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:16px;text-align:center}
+.st b{display:block;font:700 30px "Space Grotesk";color:var(--ac)}.st span{font-size:13px;color:var(--mut)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:26px;transition:.3s}
+.card:hover{border-color:var(--ac);transform:translateY(-4px)}
+.ic{--c:var(--ac);width:54px;height:54px;border-radius:16px;background:color-mix(in srgb,var(--c) 14%,transparent);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);display:grid;place-items:center;margin-bottom:16px;color:var(--c);position:relative;transition:.3s}
+.ic svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;animation:ib 3.6s ease-in-out infinite}
+.ic::after{content:"";position:absolute;inset:-1px;border-radius:16px;border:1px solid var(--c);opacity:0;animation:rg 3.6s ease-out infinite}
+.card:hover .ic{background:var(--c);color:#fff;transform:rotate(-6deg) scale(1.06)}
+@keyframes ib{50%{transform:translateY(-3px)}}
+@keyframes rg{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(1.4)}}
+.card h3{font-size:20px;margin-bottom:8px}.card p{color:var(--mut);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{padding:6px 13px;border-radius:9px;background:var(--chip);font-size:13px;font-weight:500}
+.card.soc{border-color:rgba(245,158,11,.5)}.card.soc .ic{--c:var(--or)}
+.card.soft .ic{--c:#10b981}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;margin-bottom:60px}
+.proj:nth-child(even) .shot{order:2}
+.shot{display:block;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--panel);box-shadow:0 30px 70px -35px rgba(59,130,246,.6);transition:.4s}
+.shot:hover{transform:scale(1.025)}
+.shot img{width:100%;display:block}
+.tag{display:inline-block;padding:5px 13px;border-radius:99px;background:var(--chip);color:var(--ac);font-size:13px;font-weight:600;margin-bottom:12px}
+.proj h3{font-size:30px;margin-bottom:10px}.proj p{color:var(--mut);margin-bottom:6px}
+.tl{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tl li{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:14px 18px;display:flex;gap:12px;align-items:center;font-size:15px}
+.tl li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:rgba(34,197,94,.18);color:#22c55e;display:grid;place-items:center;font-size:13px;font-weight:700}
+.tl small{display:block;color:var(--mut)}
+.cg{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.cl{display:flex;align-items:center;gap:14px;padding:15px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel);margin-bottom:12px;transition:.2s;font-size:15px;overflow-wrap:anywhere}
+.cl:hover{border-color:var(--ac);transform:translateX(4px)}
+[dir=rtl] .cl:hover{transform:translateX(-4px)}
+.cl b{flex:none;width:40px;height:40px;border-radius:11px;background:var(--chip);color:var(--ac);display:grid;place-items:center;font-size:12px}
+form{border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:26px;display:grid;gap:14px}
+input,textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:inherit;font-size:15px}
+input:focus,textarea:focus,.btn:focus-visible,.ib:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.er{color:#f43f5e;font-size:13px;display:none}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#toast{position:fixed;inset-inline-end:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ac);color:#fff;padding:13px 20px;border-radius:14px;font-weight:600;transform:translateY(90px);opacity:0;transition:.4s;z-index:30}
+#toast.s{transform:none;opacity:1}
+.rv{opacity:0;transform:translateY(26px);transition:.8s cubic-bezier(.16,1,.3,1)}.rv.on{opacity:1;transform:none}
+@media(max-width:860px){nav{display:none;position:absolute;inset:68px 0 auto;flex-direction:column;background:var(--bg);padding:14px 22px;border-bottom:1px solid var(--line)}nav.o{display:flex}nav a{padding:12px 14px;font-size:16px}#menu{display:block}
+.hg,.ag,.proj,.cg,.g3,.tl{grid-template-columns:1fr}.proj:nth-child(even) .shot{order:0}.frame{max-width:360px;margin:auto}.fl.a{inset-inline-end:-4px}.fl.b{inset-inline-start:-4px}section{padding:64px 0}}
+.hero{min-height:100svh}
+.note{display:flex;gap:14px;align-items:flex-start;max-width:720px;margin:-18px 0 40px;padding:16px 18px;border:1px solid var(--line);border-inline-start:4px solid var(--or);border-radius:14px;background:var(--panel);font-size:15px;color:var(--mut)}
+.note svg{flex:none;width:24px;height:24px;margin-top:3px;fill:none;stroke:var(--or);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.note b{color:var(--tx)}
+.av{position:relative;width:150px;height:150px;margin:0 auto 18px;padding:5px;border-radius:50%;border:2px solid var(--ac);animation:ib 3.6s ease-in-out infinite}
+.av::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid var(--ac);opacity:0;animation:rg 3.6s ease-out infinite}
+.av .in{width:100%;height:100%;border-radius:50%;overflow:hidden;background:linear-gradient(160deg,#dbeafe,#7aa7f5)}
+.av img{width:100%;height:100%;object-fit:cover;display:block;mix-blend-mode:multiply}
+.frame{animation:sw 7s ease-in-out infinite}
+@keyframes sw{50%{transform:rotate(.8deg) translateY(-7px)}}
+.card.act{border-color:var(--ac);transform:translateY(-3px)}
+.card.act .ic{background:var(--c);color:#fff;transform:rotate(-6deg) scale(1.06)}
+.btn:active,.cl:active,.shot:active,.ib:active{transform:scale(.96)}
+@media(max-width:520px){.logo small{display:none}.bar{gap:8px}.ib{min-width:38px;padding:0 9px}.wrap{padding:0 16px}h1{font-size:34px}.hero{padding-top:96px}.stats{gap:8px}.st{padding:12px 6px}.st b{font-size:24px}.st span{font-size:12px}.fl{font-size:12px;padding:8px 11px}.proj h3{font-size:26px}.card{padding:22px}form{padding:20px}.row .btn{flex:1;justify-content:center}.chips span{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="#home" class="logo"><b>MT</b><span>MOHAMMED<small data-en="Web Application Developer" data-ar="مطوّر تطبيقات ويب">Web Application Developer</small></span></a>
+<nav id="nav">
+<a href="#home" data-en="Home" data-ar="الرئيسية">Home</a><a href="#about" data-en="About" data-ar="نبذة">About</a><a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a><a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+</nav>
+<button class="ib" id="theme" aria-label="Theme">☀</button>
+<button class="ib" id="lang" aria-label="Language">عربي</button>
+<button class="ib" id="menu" aria-label="Menu">☰</button>
+</div></header>
+
+<main>
+<section class="hero" id="home">
+<div class="blob" style="width:380px;height:380px;background:#3b82f6;top:10%;left:-5%"></div>
+<div class="blob" style="width:300px;height:300px;background:#f59e0b;bottom:5%;right:5%;animation-delay:-5s;opacity:.15"></div>
+<div class="wrap hg">
+<div>
+<span class="pill"><i class="dot"></i><span data-en="Available for freelance projects" data-ar="متاح لمشاريع العمل الحر">Available for freelance projects</span></span>
+<h1><span data-en="Hi, I'm Mohammed." data-ar="أهلاً، أنا محمد.">Hi, I'm Mohammed.</span><br><em data-en="I build web apps that work." data-ar="أبني تطبيقات ويب تعمل بإتقان.">I build web apps that work.</em></h1>
+<div class="role" id="role"></div>
+<p class="lead" data-en="I design and build fast, bilingual web applications for businesses. I use my knowledge from studying cybersecurity and the labs I have solved to build apps with high security." data-ar="أصمّم وأطوّر تطبيقات ويب سريعة وثنائية اللغة للشركات. أستخدم معرفتي في دراسة الأمن السيبراني والمختبرات (Labs) التي قمت بحلها لبناء تطبيقات بأمان عالٍ.">I design and build fast, bilingual web applications for businesses. I use my knowledge from studying cybersecurity and the labs I have solved to build apps with high security.</p>
+<div class="row"><a class="btn p" href="#projects" data-en="See my work" data-ar="شاهد أعمالي">See my work</a><a class="btn" href="#contact" data-en="Hire me" data-ar="وظّفني">Hire me</a></div>
+</div>
+<div style="position:relative">
+<div class="frame"><div class="fb"><i></i><i></i><i></i></div><div class="ph"><img src="img/me.jpg" alt="Mohammed Tarig"></div></div>
+<div class="fl a">Web Apps<small data-en="React · Next.js · Supabase" data-ar="React · Next.js · Supabase">React · Next.js · Supabase</small></div>
+<div class="fl b">SOC<small>Splunk · SIEM · Wireshark</small></div>
+</div>
+</div>
+</section>
+
+<section id="about"><div class="wrap ag rv">
+<div class="card" style="text-align:center;padding:34px"><div class="av"><div class="in"><img src="img/about.jpg" alt="Mohammed Tarig"></div></div><h3>Mohammed Tarig</h3><p data-en="Freelance web developer" data-ar="مطوّر ويب مستقل">Freelance web developer</p><div class="chips" style="justify-content:center"><span data-en="Web Apps" data-ar="تطبيقات ويب">Web Apps</span><span>SOC</span><span>UI/UX</span><span>AI</span></div></div>
+<div>
+<div class="eb" data-en="About me" data-ar="نبذة عني">About me</div>
+<h2 data-en="Where clean code meets security thinking." data-ar="حيث يلتقي الكود النظيف بالتفكير الأمني.">Where clean code meets security thinking.</h2>
+<p class="sub" style="margin-bottom:0" data-en="I have one year of experience building web applications: the interface, the database and the login system. I use the knowledge I gained studying cybersecurity and SOC to build apps that work securely. I also use AI tools and prompt engineering to ship faster without lowering quality." data-ar="لدي خبرة سنة في بناء تطبيقات الويب: الواجهة وقاعدة البيانات ونظام تسجيل الدخول. أستخدم معرفتي التي اكتسبتها في دراسة الأمن السيبراني والـ SOC في بناء تطبيقات تعمل بأمان. كما أستخدم أدوات الذكاء الاصطناعي وهندسة الأوامر لأنجز أسرع دون التنازل عن الجودة.">I have one year of experience building web applications: the interface, the database and the login system. I use the knowledge I gained studying cybersecurity and SOC to build apps that work securely. I also use AI tools and prompt engineering to ship faster without lowering quality.</p>
+<div class="stats"><div class="st"><b data-n="3">0</b><span data-en="Live projects" data-ar="مشاريع منشورة">Live projects</span></div><div class="st"><b data-n="1">0</b><span data-en="Year of experience" data-ar="سنة خبرة">Year of experience</span></div><div class="st"><b data-n="6">0</b><span data-en="Training programs" data-ar="برامج تدريبية">Training programs</span></div></div>
+</div></div></section>
+
+<section id="services" style="padding-top:0"><div class="wrap">
+<div class="rv"><div class="eb" data-en="What I do" data-ar="ماذا أقدّم">What I do</div><h2 data-en="Services for your business" data-ar="خدمات لمشروعك">Services for your business</h2><p class="sub" data-en="From a first idea to a deployed product." data-ar="من الفكرة الأولى إلى منتج منشور.">From a first idea to a deployed product.</p></div>
+<div class="g3">
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 12l3-3 3 2 4-4"/></svg></div><h3 data-en="Web applications" data-ar="تطبيقات الويب">Web applications</h3><p data-en="Dashboards, stores and booking platforms with login, database and charts." data-ar="لوحات تحكم ومتاجر ومنصات حجز مع تسجيل دخول وقاعدة بيانات ورسوم بيانية.">Dashboards, stores and booking platforms with login, database and charts.</p></div>
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></div><h3 data-en="UI/UX design" data-ar="تصميم UI/UX">UI/UX design</h3><p data-en="Clear, responsive interfaces in English and Arabic, including right-to-left layouts." data-ar="واجهات واضحة ومتجاوبة بالعربية والإنجليزية، مع دعم الاتجاه من اليمين لليسار.">Clear, responsive interfaces in English and Arabic, including right-to-left layouts.</p></div>
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3 data-en="Security review" data-ar="مراجعة أمنية">Security review</h3><p data-en="Safer sign-in, data handling and log monitoring built in from the start." data-ar="تسجيل دخول ومعالجة بيانات ومراقبة سجلات أكثر أمانًا منذ البداية.">Safer sign-in, data handling and log monitoring built in from the start.</p></div>
+</div></div></section>
+
+<section id="skills" style="background:var(--panel)"><div class="wrap">
+<div class="rv"><div class="eb" data-en="Skills" data-ar="المهارات">Skills</div><h2 data-en="Tools I work with" data-ar="الأدوات التي أعمل بها">Tools I work with</h2><p class="sub" data-en="Three areas: building the web, defending systems, and working well with people." data-ar="ثلاثة مجالات: بناء الويب، وحماية الأنظمة، والعمل الجيد مع الناس.">Three areas: building the web, defending systems, and working well with people.</p></div>
+<div class="g3">
+<div class="card soc rv" style="background:var(--bg)"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><circle cx="12" cy="11" r="2.5"/><path d="M14 13l2.5 2.5"/></svg></div><h3 data-en="SOC skills" data-ar="مهارات SOC">SOC skills</h3><p data-en="Monitoring, log analysis and incident response." data-ar="المراقبة وتحليل السجلات والاستجابة للحوادث.">Monitoring, log analysis and incident response.</p><div class="chips"><span>Splunk</span><span>Wireshark</span><span>Elasticsearch</span><span>SIEM</span></div></div>
+<div class="card rv" style="background:var(--bg)"><div class="ic"><svg viewBox="0 0 24 24"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></div><h3 data-en="Web &amp; AI skills" data-ar="مهارات الويب والذكاء الاصطناعي">Web &amp; AI skills</h3><p data-en="Front end, back end and AI-assisted work." data-ar="الواجهة الأمامية والخلفية والعمل بمساعدة الذكاء الاصطناعي.">Front end, back end and AI-assisted work.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>Python</span><span>UI/UX</span><span data-en="AI problem solving" data-ar="حل المشكلات بالذكاء الاصطناعي">AI problem solving</span><span data-en="Prompt engineering" data-ar="هندسة الأوامر">Prompt engineering</span></div></div>
+<div class="card soft rv" style="background:var(--bg)"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 3-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14c2.8.2 4.5 2 4.5 4.5"/></svg></div><h3 data-en="Soft skills" data-ar="المهارات الناعمة">Soft skills</h3><p data-en="How I work with clients and teams." data-ar="طريقتي في العمل مع العملاء والفرق.">How I work with clients and teams.</p><div class="chips"><span data-en="Logical thinking" data-ar="التفكير المنطقي">Logical thinking</span><span data-en="Communication" data-ar="مهارات التواصل">Communication</span><span data-en="Time management" data-ar="إدارة الوقت">Time management</span><span data-en="Teamwork" data-ar="العمل مع الفريق">Teamwork</span><span data-en="Adaptability" data-ar="سرعة التكيّف">Adaptability</span><span data-en="Attention to detail" data-ar="الدقة والاهتمام بالتفاصيل">Attention to detail</span></div></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<div class="rv"><div class="eb" data-en="Selected work" data-ar="أعمال مختارة">Selected work</div><h2 data-en="Projects you can open and use" data-ar="مشاريع يمكنك فتحها وتجربتها">Projects you can open and use</h2><p class="sub" data-en="All three are live. Click a screenshot to visit the site." data-ar="المشاريع الثلاثة منشورة. اضغط على الصورة لزيارة الموقع.">All three are live. Click a screenshot to visit the site.</p>
+<div class="note"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg><p data-en="<b>Sign-in instructions:</b> If a project asks you to sign in, use your real email address. Then open the confirmation email in your inbox and click the confirmation link. After it is verified, you can enter the project." data-ar="<b>تعليمات تسجيل الدخول:</b> إذا كان المشروع يتطلب تسجيل الدخول، فاستخدم بريدك الإلكتروني الحقيقي، ثم افتح رسالة التأكيد في بريدك واضغط على رابط تأكيد تسجيل الدخول. بعد التحقق بنجاح، يمكنك الدخول إلى المشروع."><b>Sign-in instructions:</b> If a project asks you to sign in, use your real email address. Then open the confirmation email in your inbox and click the confirmation link. After it is verified, you can enter the project.</p></div></div>
+
+<div class="proj rv"><a class="shot" href="https://viso-manager.netlify.app/en/profile" target="_blank" rel="noopener"><img src="img/viso.jpg" alt="VISO dashboard" loading="lazy"></a>
+<div><span class="tag" data-en="Finance dashboard" data-ar="لوحة مالية">Finance dashboard</span><h3>VISO</h3><p data-en="Upload Excel or CSV files and see balances, debit and credit, and charts in English or Arabic. Users sign in with Supabase and data is stored in PostgreSQL." data-ar="ارفع ملفات Excel أو CSV وشاهد الأرصدة والمدين والدائن والرسوم البيانية بالعربية أو الإنجليزية. تسجيل الدخول عبر Supabase والبيانات في PostgreSQL.">Upload Excel or CSV files and see balances, debit and credit, and charts in English or Arabic. Users sign in with Supabase and data is stored in PostgreSQL.</p>
+<div class="chips"><span>Next.js</span><span>React</span><span>JavaScript</span><span>Tailwind CSS</span><span>Supabase</span><span>PostgreSQL</span><span>Chart.js</span><span>PapaParse</span><span>Vitest</span><span>GitHub</span><span>Netlify</span></div>
+<div class="row" style="margin-top:20px"><a class="btn p" href="https://viso-manager.netlify.app/en/profile" target="_blank" rel="noopener" data-en="Live demo" data-ar="التجربة المباشرة">Live demo</a></div></div></div>
+
+<div class="proj rv"><a class="shot" href="https://xlanora.netlify.app/ar/" target="_blank" rel="noopener"><img src="img/xlanora.jpg" alt="XLANORA marketplace" loading="lazy"></a>
+<div><span class="tag" data-en="Service marketplace" data-ar="سوق خدمات">Service marketplace</span><h3>XLANORA</h3><p data-en="A bilingual marketplace where clients find freelancers, compare services and book work in one place, with accounts and a local and online database." data-ar="سوق ثنائي اللغة يجد فيه العملاء المستقلين ويقارنون الخدمات ويحجزون العمل في مكان واحد، مع حسابات وقاعدة بيانات محلية وسحابية.">A bilingual marketplace where clients find freelancers, compare services and book work in one place, with accounts and a local and online database.</p>
+<div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>SQLite</span><span>Supabase</span><span>PostgreSQL</span><span>Authentication</span><span>Vitest</span><span>Git &amp; GitHub</span><span>Netlify</span></div>
+<div class="row" style="margin-top:20px"><a class="btn p" href="https://xlanora.netlify.app/ar/" target="_blank" rel="noopener" data-en="Live demo" data-ar="التجربة المباشرة">Live demo</a></div></div></div>
+
+<div class="proj rv"><a class="shot" href="https://6b1f50a0c43e50b622afd3a0--lumirastore.netlify.app" target="_blank" rel="noopener"><img src="img/lumira.jpg" alt="Lumira electronics store" loading="lazy"></a>
+<div><span class="tag" data-en="Online store" data-ar="متجر إلكتروني">Online store</span><h3>Lumira</h3><p data-en="An electronics store for phones, laptops, audio and gaming, with search, a basket, order tracking and USD pricing." data-ar="متجر إلكترونيات للهواتف والحواسيب والصوتيات والألعاب، مع بحث وسلة مشتريات وتتبّع الطلبات وأسعار بالدولار.">An electronics store for phones, laptops, audio and gaming, with search, a basket, order tracking and USD pricing.</p>
+<div class="chips"><span>React</span><span>Tailwind CSS</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+<div class="row" style="margin-top:20px"><a class="btn p" href="https://6b1f50a0c43e50b622afd3a0--lumirastore.netlify.app" target="_blank" rel="noopener" data-en="Live demo" data-ar="التجربة المباشرة">Live demo</a></div></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="rv"><div class="eb" data-en="Training" data-ar="التدريب">Training</div><h2 data-en="Programs I completed" data-ar="برامج أنجزتها">Programs I completed</h2></div>
+<ul class="tl rv">
+<li><span>SOC Level 1<small>TryHackMe</small></span></li>
+<li><span>Cybersecurity Job Simulation<small>Mastercard</small></span></li>
+<li><span>Introduction to Cybersecurity<small>Commonwealth Bank · Forage</small></span></li>
+<li><span>Network Security<small>TCM Security</small></span></li>
+<li><span>Forward Program<small>McKinsey.org</small></span></li>
+<li><span>Claude 101: Prompt Engineering &amp; AI Workflows<small>Claude Academy</small></span></li>
+</ul></div></section>
+
+<section id="contact" style="background:var(--panel)"><div class="wrap cg">
+<div class="rv"><div class="eb" data-en="Contact" data-ar="تواصل">Contact</div><h2 data-en="Let's build your project." data-ar="لنبنِ مشروعك معًا.">Let's build your project.</h2><p class="sub" data-en="Tell me what you need. I reply on the same day." data-ar="أخبرني بما تحتاجه. أردّ في نفس اليوم.">Tell me what you need. I reply on the same day.</p>
+<a class="cl" href="mailto:mo.t.hassan001@gmail.com"><b>@</b>mo.t.hassan001@gmail.com</a>
+<a class="cl" href="https://github.com/Mohammad002418" target="_blank" rel="noopener"><b>GH</b>github.com/Mohammad002418</a>
+<a class="cl" href="https://www.linkedin.com/in/mot90154" target="_blank" rel="noopener"><b>in</b>linkedin.com/in/mot90154</a></div>
+<form id="f" class="rv" novalidate>
+<div><input id="n" placeholder="Name" data-ph-en="Your name" data-ph-ar="اسمك"><p class="er" data-en="Enter your name." data-ar="أدخل اسمك.">Enter your name.</p></div>
+<div><input id="e" type="email" placeholder="Email" data-ph-en="Your email" data-ph-ar="بريدك الإلكتروني"><p class="er" data-en="Enter a valid email address." data-ar="أدخل بريدًا إلكترونيًا صحيحًا.">Enter a valid email address.</p></div>
+<div><textarea id="m" rows="5" data-ph-en="Tell me about your project" data-ph-ar="حدّثني عن مشروعك"></textarea><p class="er" data-en="Write a short message." data-ar="اكتب رسالة قصيرة.">Write a short message.</p></div>
+<button class="btn p" type="submit" data-en="Send message" data-ar="إرسال الرسالة">Send message</button>
+</form></div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="y"></span> Mohammed Tarig</span><span data-en="Designed and built by Mohammed" data-ar="تصميم وتطوير محمد">Designed and built by Mohammed</span></div></footer>
+<div id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const R={en:["Web Application Developer","UI/UX Designer","SOC & Cybersecurity Learner"],ar:["مطوّر تطبيقات ويب","مصمّم UI/UX","متدرّب SOC وأمن سيبراني"]};
+const T={en:["Message ready in your email app.",""],ar:["الرسالة جاهزة في تطبيق البريد.",""]};
+let L='en',ri=0,ci=0,del=false;
+try{L=localStorage.getItem('lang')||((navigator.language||'').startsWith('ar')?'ar':'en')}catch(e){}
+function setLang(l){L=l;const h=document.documentElement;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';
+$$('[data-en]').forEach(e=>e.innerHTML=e.dataset[l]);
+$$('[data-ph-en]').forEach(e=>e.placeholder=e.dataset['ph'+(l=='ar'?'Ar':'En')]);
+$('#lang').textContent=l=='ar'?'EN':'عربي';ri=0;ci=0;del=false;
+document.title=l=='ar'?'محمد طارق — مطوّر تطبيقات ويب':'Mohammed Tarig — Web Application Developer';
+$('[data-en="Hi, I\'m Mohammed."]')&&0;try{localStorage.setItem('lang',l)}catch(e){}}
+function type(){const w=R[L][ri];ci+=del?-1:1;$('#role').textContent=w.slice(0,ci);let d=del?35:70;
+if(!del&&ci==w.length){del=true;d=1400}else if(del&&ci==0){del=false;ri=(ri+1)%R[L].length;d=300}setTimeout(type,d)}
+$('#lang').onclick=()=>setLang(L=='ar'?'en':'ar');
+$('#theme').onclick=()=>{const h=document.documentElement,d=h.dataset.theme=='dark';h.dataset.theme=d?'light':'dark';$('#theme').textContent=d?'☾':'☀';try{localStorage.setItem('theme',h.dataset.theme)}catch(e){}};
+try{const t=localStorage.getItem('theme');if(t){document.documentElement.dataset.theme=t;$('#theme').textContent=t=='dark'?'☀':'☾'}}catch(e){}
+$('#menu').onclick=()=>$('#nav').classList.toggle('o');
+$$('nav a').forEach(a=>a.onclick=()=>$('#nav').classList.remove('o'));
+$('#y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);e.target.querySelectorAll('[data-n]').forEach(c=>{const n=+c.dataset.n;let i=0;const t=setInterval(()=>{c.textContent=++i+'+';if(i>=n)clearInterval(t)},180)})}}),{threshold:.15});
+$$('.rv').forEach(e=>io.observe(e));
+const secs=$$('section[id]'),links=$$('nav a');
+addEventListener('scroll',()=>{let c='home';secs.forEach(s=>{if(scrollY>=s.offsetTop-140)c=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+c))},{passive:true});
+$('#f').onsubmit=e=>{e.preventDefault();let ok=true;const f=[['#n',v=>v.trim()],['#e',v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim())],['#m',v=>v.trim()]];
+f.forEach(([s,t])=>{const i=$(s),b=t(i.value);i.parentNode.querySelector('.er').style.display=b?'none':'block';if(!b)ok=false});
+if(!ok)return;const b=encodeURIComponent($('#m').value+'\n\n— '+$('#n').value+' ('+$('#e').value+')');
+location.href='mailto:mo.t.hassan001@gmail.com?subject='+encodeURIComponent('Portfolio: '+$('#n').value)+'&body='+b;
+const t=$('#toast');t.textContent=T[L][0];t.classList.add('s');setTimeout(()=>t.classList.remove('s'),4000);$('#f').reset()};
+if(matchMedia('(hover:none)').matches){const io2=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('act',e.isIntersecting)),{rootMargin:'-38% 0px -38% 0px'});$$('.card').forEach(c=>io2.observe(c))}
+setLang(L);type();
+</script>
+</body>
+</html>
